@@ -7,21 +7,68 @@
 <meta name="theme-color" content="#2a241d"><link rel="icon" href="./mark.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="./first.webp" media="(min-width:761px)"><link rel="preload" as="image" href="./first_s.webp" media="(max-width:760px)">
 <meta property="og:title" content="PIG IRON. Teach a robot to box"><meta property="og:description" content="Box with a two tonne robot. It learns how you fight. Then send it in alone, or fight it yourself."><meta property="og:image" content="https://continad.github.io/pig-iron-site/share.jpg"><meta name="twitter:card" content="summary_large_image">
-  <script type="module" crossorigin src="./assets/index-SAMhL6NW.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/habits-C5ZDE7Ed.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-BHfBQeya.css">
+  <script type="module" crossorigin src="./assets/index-CyrOuLzN.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/habits-BQ8TxANC.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-Brvj3fRE.css">
 </head>
 <body data-mode="load">
 <canvas id="c" aria-label="The pit: two robots facing each other"></canvas>
 <div class="shade" aria-hidden="true"></div>
 <header>
-  <a class="brand" href="./" aria-label="PIG IRON"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#mark"/></svg><span>PIG IRON</span></a>
-  <button id="snd" class="plain" aria-pressed="false">Sound off</button>
+  <a class="brand" href="./" data-go="hall" aria-label="PIG IRON"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#mark"/></svg><span>PIG IRON</span></a>
+  <nav id="nav" aria-label="The page"><a href="#build" data-go="build">Build</a><a href="#teach" data-go="teach">Teach</a><a href="#out" data-go="out">Fight</a><a href="#fees" data-go="fees">Fees</a><a href="#coin" data-go="coin">Coin</a></nav>
+  <div class="right"><a id="topcoin" href="#coin" data-go="coin"></a><button id="mine" class="plain">My robot</button><button id="shut" class="plain" data-home>Close</button><button id="snd" class="plain" aria-pressed="false">Sound off</button></div>
 </header>
 <div id="load" role="status"><div><b>Opening the hall</b><i><em></em></i></div></div>
-<section id="home">
-  <div class="say"><h1>It learns how<br>you fight.</h1><p>Build a two tonne robot and box with it. Then send it in alone, or fight it yourself.</p></div>
-  <div class="go"><button id="fight" class="main">Fight<kbd>Enter</kbd></button><button id="alone0" class="second" hidden>Let it fight alone</button><button id="bench" class="second">Change your robot</button></div>
+<div id="cut" aria-hidden="true"></div>
+<div id="castlabels" aria-hidden="true"><span></span><span></span><span></span></div>
+<main id="story" tabindex="-1">
+<section id="home" data-act="hall">
+  <div class="top"><div class="say"><h1>It learns how<br>you fight.</h1><p>Build a two tonne robot and box with it, right here. It copies how you fight. Then it goes out and fights without you.</p></div>
+  <div class="go"><button id="fight" class="main">Fight<kbd>Enter</kbd></button><button id="friend" class="second">Fight a friend</button><button id="tour" class="second">Tournament</button><button id="bench" class="second">Change your robot</button></div></div>
+  <p id="herocoin"><a href="#coin" data-go="coin"></a><button class="ln">Copy contract</button></p><ol class="how"><li><a href="#build" data-go="build"><b>Build</b>Four bodies, five weapons, your own logo</a></li><li><a href="#teach" data-go="teach"><b>Teach</b>One fight and it has your habits</a></li><li><a href="#out" data-go="out"><b>Send it in</b>Eight robots, three fights, one winner</a></li><li><a href="#fees" data-go="fees"><b>Win</b>Trading fees are the prize, once prize cups open</a></li></ol>
+</section>
+<section data-act="build" id="s-build"><div class="col">
+  <h2>Build it.</h2><p class="lead">Every part costs you something. Longer arms tip over sooner, a wrecking ball can’t cover. Pick one and the crane brings it.</p>
+  <div id="pick"></div><p id="partsay" aria-live="polite"></p>
+  <div class="row"><button id="tobench2" class="second">Paint, name and logo</button></div>
+</div></section>
+<section data-act="teach" id="s-teach"><div class="col big">
+  <h2>It copies you.</h2><p class="lead" id="tnote"></p>
+  <div id="lanes"></div><p class="keyline"><s class="light"></s>Punch<s class="heavy"></s>Heavy<s class="cover"></s>Cover<s class="slip"></s>Slip</p>
+  <div class="two"><ol class="steps"><li><b>You fight.</b> 90 seconds at most.</li><li><b>It copies.</b> A few seconds, on your own computer.</li><li><b>It spars alone.</b> Hundreds of fights in the seconds after yours.</li><li><b>It gets better</b> with every fight you give it.</li></ol><div id="trow"></div></div>
+</div></section>
+<section data-act="out" id="s-out"><div class="wide">
+  <h2>Then it goes out.</h2>
+  <div class="ways"><button data-way="friend"><b>Against a friend</b><span>Send a link. You both drive, or you find out whose robot learned more.</span></button><button data-way="cup"><b>Alone</b><span>Eight robots, three rounds, nobody at the buttons.</span></button><button data-way="self"><b>Against you</b><span id="selfsay">Your own habits, in other paint. It needs one fight first.</span></button></div>
+</div></section>
+<section data-act="fees" id="s-fees"><div class="col">
+  <h2>Fees become prizes.</h2><p class="lead">Every trade of <span class="tkr"></span> on pump.fun pays its creator a small fee. We claim it, and every ten minutes it is the pot of a cup. One robot in eight wins, the other seven get nothing.</p>
+  <div class="split" id="split"></div>
+  <div class="sl"><label>Traded in an hour<output id="o-vol"></output><input id="s-vol" type="range" min="0" max="1000"></label><label>Market cap<output id="o-cap"></output><input id="s-cap" type="range" min="0" max="1000"></label><label>Robots in a cup<output id="o-bots"></output><input id="s-bots" type="range" min="1" max="50"></label></div>
+  <p class="sum">pump.fun pays <b id="f-rate"></b>, so <b id="f-fees"></b> an hour. That is <b id="f-pot"></b> in every cup, after the network’s own costs a little less. <b id="f-win"></b> <b id="f-purse"></b><span id="f-avg"></span>.</p>
+  <p class="fine"><span class="roundstate"></span> <span id="f-now"></span> <button id="f-real" class="ln" hidden>Back to the real ones</button> <a href="#money" data-go="money">All the rules and numbers</a></p>
+</div></section>
+<section data-act="coin" id="s-coin"><div class="col">
+  <h2 id="coinhead"></h2><p class="lead" id="coinlead"></p>
+  <dl class="ca"><div><dt>Contract</dt><dd><code id="ca"></code><button id="cacopy" class="ln" hidden>Copy</button><a id="cascan" class="ln" hidden target="_blank" rel="noopener">Solscan</a><a id="cabuy" class="ln" hidden target="_blank" rel="noopener">pump.fun</a></dd></div><div><dt>Payout wallet</dt><dd><code id="pay"></code><a id="payscan" class="ln" hidden target="_blank" rel="noopener">Solscan</a></dd></div></dl>
+  <div class="buys" id="buys"></div>
+  <div class="now"><p><b>Works today</b>Fighting, building, teaching, friend links, cups without prizes.</p><p><b id="soon">Comes with the coin</b>Sign in with your wallet, prize cups. <span class="roundstate"></span> Parts and looks for <span class="tkr"></span> come later, and what you spend there is burned.</p></div>
+  <footer><a href="#money" data-go="money">Rules and numbers</a><a href="./credits.txt" target="_blank">Credits</a><a class="xlink" hidden target="_blank" rel="noopener">X</a><span>Winning is never promised. Most robots win nothing.</span></footer>
+</div></section>
+</main>
+<section id="minepage" class="page" aria-label="My robot"><div class="in"></div></section>
+<div id="pins" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+<section id="moneypage" class="page wideone" aria-label="Rules and numbers"><div class="in"></div></section>
+<button id="reelx" class="second">Back to my robot</button>
+<section id="meet" class="low">
+  <div class="say"><h2 aria-live="polite"></h2><p></p><div id="linkrow" hidden><input id="link" type="text" readonly aria-label="Link for your friend"><button id="copy" class="main">Copy link</button></div></div>
+  <div class="go"><button id="mgo" class="main">Fight</button><button id="mfind" class="second"></button><button id="mbench" class="second">Change your robot</button><button id="mback" class="plain">Back</button></div>
+</section>
+<section id="cup" class="low">
+  <div class="say"><h2 aria-live="polite"></h2><p></p><small id="cfoot"></small></div>
+  <div id="tree" role="group" aria-label="The cup"></div>
+  <div class="go"><button id="cgo" class="main"></button><button id="ctwo" class="second"></button><button id="cback" class="plain">Back</button></div>
 </section>
 <section id="hud" aria-hidden="true">
   <div class="who a"><svg class="fig" viewBox="0 0 60 64"></svg><div><p class="nm"><b></b><span></span></p><div class="gau" data-k="head"><em>Head</em><div class="air"><i></i></div></div><div class="gau" data-k="chest"><em>Chest</em><div class="air"><i></i></div></div><div class="gau" data-k="air"><em>Air</em><div class="air"><i></i></div></div><div class="gau"><em>Balance</em><div class="lvl"><i></i></div></div></div></div>
@@ -30,7 +77,7 @@
 </section>
 <div id="call" aria-live="polite"></div>
 <div id="keys"><span><kbd>A</kbd><kbd>D</kbd> Step</span><span><kbd>J</kbd> Punch</span><span><kbd>K</kbd> Heavy</span><span><kbd>L</kbd> Cover</span><span><kbd>Space</kbd> Slip</span><span><kbd>S</kbd> Aim low</span></div>
-<section id="end"><h2></h2><p></p><div class="row"><button id="again" class="main">Fight again<kbd>Enter</kbd></button><button id="next" class="second" hidden>Fight again</button><button id="alone" class="second" hidden>Let it fight alone</button><button id="clip" class="second" hidden>Save the clip</button><button id="tobench" class="plain">Bench</button></div><div id="took"></div></section>
+<section id="end"><h2></h2><p></p><div class="row"><button id="again" class="main">Fight again<kbd>Enter</kbd></button><button id="next" class="second" hidden>Fight again</button><button id="alone" class="second" hidden>Let it fight alone</button><button id="clip" class="second" hidden>Save the clip</button><button id="tomine" class="plain">My robot</button><button id="tobench" class="plain">Change parts</button></div><div id="took"></div></section>
 <button id="take" class="second">Take over</button>
 <section id="shop" aria-label="The bench"></section>
 <div id="pad" aria-hidden="true"><div class="stick"><i></i></div><div class="btns"><button data-b="64">Slip</button><button data-b="32">Cover</button><button data-b="8">Punch</button><button data-b="16" class="big">Heavy</button></div></div>
