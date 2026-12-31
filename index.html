@@ -7,11 +7,11 @@
 <meta name="theme-color" content="#2a241d"><link rel="icon" href="./mark.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="./first.webp" media="(min-width:761px)"><link rel="preload" as="image" href="./first_s.webp" media="(max-width:760px)">
 <meta property="og:title" content="PIG IRON. Teach a robot to box"><meta property="og:description" content="Box with a two tonne robot. It learns how you fight. Then send it in alone, or fight it yourself."><meta property="og:image" content="https://continad.github.io/pig-iron-site/share.jpg"><meta name="twitter:card" content="summary_large_image">
-  <script type="module" crossorigin src="./assets/index-DV9xt8wZ.js"></script>
+  <script type="module" crossorigin src="./assets/index-CqB7f3TF.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-9C0vUP4u.js">
   <link rel="modulepreload" crossorigin href="./assets/habits-BQ8TxANC.js">
   <link rel="modulepreload" crossorigin href="./assets/launch-hBRVrp34.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-CKxj8r2t.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-CAW05s-8.css">
 </head>
 <body data-mode="load">
 <canvas id="c" aria-label="The pit: two robots facing each other"></canvas>
@@ -19,7 +19,7 @@
 <header>
   <a class="brand" href="./" data-go="hall" aria-label="PIG IRON"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#mark"/></svg><span>PIG IRON</span></a>
   <nav id="nav" aria-label="The page"><a href="#build" data-go="build">Build</a><a href="#teach" data-go="teach">Teach</a><a href="#out" data-go="out">Fight</a><a href="#fees" data-go="fees">Fees</a><a href="#coin" data-go="coin">Coin</a></nav>
-  <div class="right"><a id="topcoin" href="#coin" data-go="coin"></a><button id="purse" hidden><b></b> won</button><button id="mine" class="plain">My robot</button><button id="shut" class="plain" data-home>Close</button><button id="snd" class="plain" aria-pressed="false">Sound off</button></div>
+  <div class="right"><a id="topcoin" href="#coin" data-go="coin"></a><button id="purse" hidden><b></b> won</button><button id="mine" class="plain">My robot</button><button id="shut" class="plain" data-home>Close</button><button id="snd" class="plain" aria-pressed="false" aria-label="Sound" title="Sound (M)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path class="on" d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11"/><path class="off" d="m16 9.500 5 5m0-5-5 5"/></svg></button></div>
 </header>
 <button id="gain" hidden aria-live="polite"></button>
 <p id="exl">Example. There is no coin yet, and nobody has been paid.</p>
@@ -28,10 +28,14 @@
 <div id="castlabels" aria-hidden="true"><span></span><span></span><span></span></div>
 <main id="story" tabindex="-1">
 <section id="home" data-act="hall">
-  <div class="top"><div class="say"><h1>It learns how<br>you fight.</h1><p>Build a two tonne robot and box with it, right here. It copies how you fight. Then it goes out and fights without you.</p></div>
-  <div class="go"><button id="fight" class="main">Fight<kbd>Enter</kbd></button><button id="friend" class="second">Fight a friend</button><button id="tour" class="second">Tournament</button><button id="bench" class="second">Change your robot</button></div></div>
-  <div id="paidline" hidden><span><b data-p="pot"></b> in the pot</span><span>Next cup in <b data-p="next"></b></span><a></a></div>
-  <p id="herocoin"><a href="#coin" data-go="coin"></a><button class="ln">Copy contract</button></p><ol class="how"><li><a href="#build" data-go="build"><b>Build</b>Four bodies, five weapons, your own logo</a></li><li><a href="#teach" data-go="teach"><b>Teach</b>One fight and it has your habits</a></li><li><a href="#out" data-go="out"><b>Send it in</b>Eight robots, three fights, one winner</a></li><li><a href="#fees" data-go="fees"><b>Win</b><span id="winline">Trading fees are the prize, once prize cups open</span></a></li></ol>
+  <div class="say"><h1>It learns how<br>you fight.</h1><p>Build a two tonne robot and box with it, right here. It copies how you fight, then it goes out and fights without you.</p><p id="winline">Once prize cups open, the winners are paid from the trading fees.</p></div>
+  <div id="menu" role="group" aria-label="Play"><i aria-hidden="true"></i>
+    <button id="fight"><b>Fight</b><span>One robot, 90 seconds</span><kbd>Enter</kbd></button>
+    <button id="friend"><b>Fight a friend</b><span>Send a link, or take whoever is here</span></button>
+    <button id="tour"><b>Tournament</b><span>Eight robots, nobody at the buttons</span></button>
+    <button id="bench"><b>Change <em>your </em>robot</b><span>Parts, paint and your own logo</span></button>
+  </div>
+  <div id="strip"><div id="paidline" hidden><span><b data-p="pot"></b> in the pot</span><span>Next cup in <b data-p="next"></b></span><a></a></div><p id="herocoin"><a href="#coin" data-go="coin"></a><button class="ln" hidden>Copy contract</button></p><a id="howto" href="#build" data-go="build">How it works<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.500v10M3.500 8.500 8 13l4.500-4.500"/></svg></a></div>
 </section>
 <section data-act="build" id="s-build"><div class="col">
   <h2>Build it.</h2><p class="lead">Every part costs you something. Longer arms tip over sooner, a wrecking ball can’t cover. Pick one and the crane brings it.</p>
