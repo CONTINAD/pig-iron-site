@@ -7,9 +7,10 @@
 <meta name="theme-color" content="#2a241d"><link rel="icon" href="./mark.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="./first.webp" media="(min-width:761px)"><link rel="preload" as="image" href="./first_s.webp" media="(max-width:760px)">
 <meta property="og:title" content="PIG IRON. Teach a robot to box"><meta property="og:description" content="Box with a two tonne robot. It learns how you fight. Then send it in alone, or fight it yourself."><meta property="og:image" content="https://continad.github.io/pig-iron-site/share.jpg"><meta name="twitter:card" content="summary_large_image">
-  <script type="module" crossorigin src="./assets/index-CyrOuLzN.js"></script>
+  <script type="module" crossorigin src="./assets/index-CJ6rVta3.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-9C0vUP4u.js">
   <link rel="modulepreload" crossorigin href="./assets/habits-BQ8TxANC.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-Brvj3fRE.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-DitORlrF.css">
 </head>
 <body data-mode="load">
 <canvas id="c" aria-label="The pit: two robots facing each other"></canvas>
@@ -26,7 +27,7 @@
 <section id="home" data-act="hall">
   <div class="top"><div class="say"><h1>It learns how<br>you fight.</h1><p>Build a two tonne robot and box with it, right here. It copies how you fight. Then it goes out and fights without you.</p></div>
   <div class="go"><button id="fight" class="main">Fight<kbd>Enter</kbd></button><button id="friend" class="second">Fight a friend</button><button id="tour" class="second">Tournament</button><button id="bench" class="second">Change your robot</button></div></div>
-  <p id="herocoin"><a href="#coin" data-go="coin"></a><button class="ln">Copy contract</button></p><ol class="how"><li><a href="#build" data-go="build"><b>Build</b>Four bodies, five weapons, your own logo</a></li><li><a href="#teach" data-go="teach"><b>Teach</b>One fight and it has your habits</a></li><li><a href="#out" data-go="out"><b>Send it in</b>Eight robots, three fights, one winner</a></li><li><a href="#fees" data-go="fees"><b>Win</b>Trading fees are the prize, once prize cups open</a></li></ol>
+  <p id="herocoin"><a href="#coin" data-go="coin"></a><button class="ln">Copy contract</button></p><ol class="how"><li><a href="#build" data-go="build"><b>Build</b>Four bodies, five weapons, your own logo</a></li><li><a href="#teach" data-go="teach"><b>Teach</b>One fight and it has your habits</a></li><li><a href="#out" data-go="out"><b>Send it in</b>Eight robots, three fights, one winner</a></li><li><a href="#fees" data-go="fees"><b>Win</b><span id="winline">Trading fees are the prize, once prize cups open</span></a></li></ol>
 </section>
 <section data-act="build" id="s-build"><div class="col">
   <h2>Build it.</h2><p class="lead">Every part costs you something. Longer arms tip over sooner, a wrecking ball can’t cover. Pick one and the crane brings it.</p>
@@ -53,7 +54,7 @@
   <h2 id="coinhead"></h2><p class="lead" id="coinlead"></p>
   <dl class="ca"><div><dt>Contract</dt><dd><code id="ca"></code><button id="cacopy" class="ln" hidden>Copy</button><a id="cascan" class="ln" hidden target="_blank" rel="noopener">Solscan</a><a id="cabuy" class="ln" hidden target="_blank" rel="noopener">pump.fun</a></dd></div><div><dt>Payout wallet</dt><dd><code id="pay"></code><a id="payscan" class="ln" hidden target="_blank" rel="noopener">Solscan</a></dd></div></dl>
   <div class="buys" id="buys"></div>
-  <div class="now"><p><b>Works today</b>Fighting, building, teaching, friend links, cups without prizes.</p><p><b id="soon">Comes with the coin</b>Sign in with your wallet, prize cups. <span class="roundstate"></span> Parts and looks for <span class="tkr"></span> come later, and what you spend there is burned.</p></div>
+  <div class="now"><p><b>Works today</b><span id="worksnow">Fighting, building, teaching, friend links, cups without prizes.</span></p><p><b id="soon">Comes with the coin</b><span id="withcoin">Sign in with your wallet, prize cups.</span> Parts and looks for <span class="tkr"></span> come later, and what you spend there is burned.</p></div>
   <footer><a href="#money" data-go="money">Rules and numbers</a><a href="./credits.txt" target="_blank">Credits</a><a class="xlink" hidden target="_blank" rel="noopener">X</a><span>Winning is never promised. Most robots win nothing.</span></footer>
 </div></section>
 </main>
