@@ -1,0 +1,152 @@
+# Arena credits
+
+**People in the crowd:** [Microsoft Rocketbox avatars and animations](https://github.com/microsoft/Microsoft-Rocketbox), (c) Microsoft Corporation, **MIT licence**.
+Dressed people only, some in clothes we recoloured, rendered to pictures with `blender/arena/crowd.py`. The MIT licence asks that its notice goes with copies, so ship the licence text from that repository with the released game.
+
+**Surfaces**, all from Poly Haven, **CC0 1.0** (public domain, credit not required, given anyway):
+
+| Texture | Used for |
+|---|---|
+| [brick_wall_006](https://polyhaven.com/a/brick_wall_006) | walls |
+| [dirty_concrete](https://polyhaven.com/a/dirty_concrete) | ground, plinths |
+| [concrete_wall_006](https://polyhaven.com/a/concrete_wall_006) | grain of the cast iron, furnace and chain |
+| [concrete_floor_worn_001](https://polyhaven.com/a/concrete_floor_worn_001), [metal_plate_02](https://polyhaven.com/a/metal_plate_02) | grain of the pit's steel plates |
+| [rusty_painted_metal](https://polyhaven.com/a/rusty_painted_metal), [green_metal_rust](https://polyhaven.com/a/green_metal_rust), [painted_metal_shutter](https://polyhaven.com/a/painted_metal_shutter) | girders, columns, cladding |
+| [weathered_brown_planks](https://polyhaven.com/a/weathered_brown_planks) | stands |
+
+**Made by us in code** (`blender/arena`): the hall, crane, ladle, furnace, stands and chain, the pit floor picture, both PIG IRON letterings, the light bake, the dust and the view outside. No AI picture service was used.
+
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+# Sound credits
+
+99 recordings from Freesound, all **CC0 1.0** (public domain, credit not required, given anyway).
+They were fetched through the FSD50K dataset (Fonseca et al., Universitat Pompeu Fabra), CC0 clips only.
+Licence text: https://creativecommons.org/publicdomain/zero/1.0/
+
+**Made by us in code** (`tools/sound/recipes.py`): the low thump, the ringing plate tones and some motor tones under the recordings, and the echo of the hall (`src/sound.js`).
+No recording was taken from a film or another game, and no AI sound service was used.
+
+Rebuild: `fetch.py`, `build.py`, `check.py`, `credits.py` in `tools/sound`.
+
+| Recording | By | Used in |
+|---|---|---|
+| [metal_clank.wav](https://freesound.org/s/59317/) | vibe_crc | fall, getup, hit_block, hit_head, hit_heavy, hit_ko, hit_light, plate_tear, rattle, servo, step |
+| [Swoosh 15 Windy](https://freesound.org/s/60002/) | qubodup | swing_light |
+| [Swipe Whoosh](https://freesound.org/s/60007/) | qubodup | swing_light |
+| [Clean Whoosh Sound](https://freesound.org/s/60013/) | qubodup | swing_light |
+| [Swosh / Whoosh / Air Cut](https://freesound.org/s/60030/) | qubodup | swing_light |
+| [aww.wav](https://freesound.org/s/124996/) | phmiller42 | crowd_groan |
+| [RoaringCrowd.wav](https://freesound.org/s/130568/) | benfree | crowd_high, crowd_roar |
+| [Industrial Fan.aif](https://freesound.org/s/132562/) | alexmol | hall |
+| [tractor idling](https://freesound.org/s/149193/) | videog | idle_engine_a |
+| [Hockey - Huge Body Check Hit Into Boards](https://freesound.org/s/161996/) | producerdan | crowd_roar |
+| [Spray 3.wav](https://freesound.org/s/164685/) | Adam_N | ui_paint |
+| [Creaking Metal - With Metallic Reverb](https://freesound.org/s/172407/) | EagleStealthTeam | getup, hit_ko, plate_tear, scrape |
+| [Febreze Spray.wav](https://freesound.org/s/178751/) | forestclay | ui_paint |
+| [Pleased Crowd.flac](https://freesound.org/s/182825/) | qubodup | crowd_high, crowd_mid |
+| [Crowd](https://freesound.org/s/184833/) | Gauraa | crowd_mid |
+| [Metal Boom](https://freesound.org/s/209772/) | Johnnyfarmer | hit_ko |
+| [Large crowd outdoor screaming and yelling during a meeting in the street of Mexico City](https://freesound.org/s/214147/) | felix.blume | crowd_high, crowd_mid, crowd_roar |
+| [small crowd cheering](https://freesound.org/s/264377/) | HowardV | crowd_high |
+| [angry mob loop.aiff](https://freesound.org/s/316640/) | benjaminharveydesign | crowd_mid |
+| [Crowd Oooh.wav](https://freesound.org/s/324890/) | Adam_N | crowd_groan, crowd_ooh |
+| [Gasp 5 with shock.wav](https://freesound.org/s/333397/) | jayfrosting | crowd_groan |
+| [Steel_On_Steel_Impacts_Many.wav](https://freesound.org/s/340493/) | mickyman5000 | count, fall, hit_head, hit_heavy, hit_ko, hit_light, plate_drop |
+| [Steel_Sheet_Hitting.wav](https://freesound.org/s/340494/) | mickyman5000 | fall, getup, hit_block, hit_head, hit_heavy, hit_ko, hit_light, plate_drop, step |
+| [Steel_Sheet_Banging.wav](https://freesound.org/s/340495/) | mickyman5000 | fall, getup, hit_block, hit_head, hit_heavy, hit_ko, hit_light, plate_drop, plate_tear, step |
+| [Steel_Drum_Bangs.wav](https://freesound.org/s/340498/) | mickyman5000 | fall, hit_head, hit_heavy, hit_ko |
+| [Light_Metal_Rattle_Long.wav](https://freesound.org/s/340504/) | mickyman5000 | fall, hit_block, hit_head, hit_heavy, hit_ko, hit_light, step |
+| [Light_Metal_Rattle_Medium_2.wav](https://freesound.org/s/340505/) | mickyman5000 | fall, getup, hit_block, hit_head, hit_heavy, hit_ko, hit_light, plate_tear, rattle, step |
+| [Steel_Disk_Scraping_Concrete_Fast_2.wav](https://freesound.org/s/340510/) | mickyman5000 | getup, scrape |
+| [Metallic_Scraping_Frantic.wav](https://freesound.org/s/340521/) | mickyman5000 | plate_tear |
+| [Metallic_Scraping_Broad_Strokes.wav](https://freesound.org/s/340522/) | mickyman5000 | getup, scrape |
+| [Metallic_Barrel_Hits_Various_2.wav](https://freesound.org/s/340533/) | mickyman5000 | fall, hit_heavy, hit_ko, hit_light, rattle |
+| [Hollow_Thuds_Many.wav](https://freesound.org/s/340567/) | mickyman5000 | fall, hit_block, oil_drip, ui_set |
+| [Metallic_Rattle_Heavy_2.wav](https://freesound.org/s/340574/) | mickyman5000 | fall, getup, hit_block, hit_head, hit_heavy, hit_ko, plate_tear, step |
+| [Repeated_Metal_Rattles.wav](https://freesound.org/s/340576/) | mickyman5000 | fall, hit_block, hit_head, hit_ko, hit_light, plate_tear, step |
+| [Scrap_Metal_Rummaging_4.wav](https://freesound.org/s/340579/) | mickyman5000 | fall, hit_block, hit_head, hit_heavy, hit_ko, hit_light, plate_tear, rattle, step |
+| [Steel_Disk_Bang_Multiple.wav](https://freesound.org/s/340583/) | mickyman5000 | fall, getup, hall, hit_heavy, hit_ko, plate_drop, rattle, step |
+| [Steel_Disk_Scrape_3.wav](https://freesound.org/s/340606/) | mickyman5000 | scrape |
+| [Steel_Disk_Scraping_Concrete_2.wav](https://freesound.org/s/340608/) | mickyman5000 | scrape |
+| [Compressor_Running.wav](https://freesound.org/s/340627/) | mickyman5000 | idle_engine_b |
+| [Factory_Crane_Roll_Long.wav](https://freesound.org/s/340633/) | mickyman5000 | hall |
+| [Laser_Machine_Lateral_Shift.wav](https://freesound.org/s/340645/) | mickyman5000 | servo, swing_heavy, swing_light |
+| [Laser_Machine_Move_Away_Fast.wav](https://freesound.org/s/340646/) | mickyman5000 | servo |
+| [Laser_Machine_Move_Away_Fast_2.wav](https://freesound.org/s/340647/) | mickyman5000 | servo |
+| [Laser_Machine_Move_Towards_and_Shift.wav](https://freesound.org/s/340648/) | mickyman5000 | servo, swing_heavy, swing_light |
+| [JCB_Hydraulic_Power_Steering.wav](https://freesound.org/s/340686/) | mickyman5000 | idle_engine_b |
+| [Laser_Machine_Diagonal_Shift_2.wav](https://freesound.org/s/340696/) | mickyman5000 | servo, swing_heavy, swing_light |
+| [Laser_Machine_Diagonal_Shift.wav](https://freesound.org/s/340697/) | mickyman5000 | servo, swing_heavy, swing_light |
+| [Zetor_6945_Engine_Very_Low_Rev.wav](https://freesound.org/s/340699/) | mickyman5000 | idle_engine_a |
+| [JCB_Bucket_Maxed_Out_1.wav](https://freesound.org/s/340712/) | mickyman5000 | getup, swing_heavy, swing_light |
+| [JCB_Bucket_Maxed_Out_2.wav](https://freesound.org/s/340713/) | mickyman5000 | getup |
+| [JCB_Bucket_Shaking.wav](https://freesound.org/s/340729/) | mickyman5000 | hit_block, hit_heavy, hit_ko, hit_light, rattle, step |
+| [JCB_Bucket_Rotating_2.wav](https://freesound.org/s/340731/) | mickyman5000 | getup, servo |
+| [JCB_Bucket_Rattling.wav](https://freesound.org/s/340733/) | mickyman5000 | fall, getup, hit_head, hit_heavy, hit_ko, hit_light, idle_engine_a, rattle |
+| [Boat Horn](https://freesound.org/s/346108/) | limetoe | horn |
+| [Crowd4.wav](https://freesound.org/s/354058/) | eeease | crowd_low |
+| [Crowd Cheering and Applause](https://freesound.org/s/360620/) | Ev-Dawg | crowd_low |
+| [Large_crowd_far_away_stereo.wav](https://freesound.org/s/360702/) | eguobyte | crowd_low |
+| [foghorn.mp3](https://freesound.org/s/371290/) | mlppeace | horn |
+| [Angle grinder - Fein 230mm - Grind 1 times](https://freesound.org/s/386097/) | ldezem | spark |
+| [Anvil - Lokomo A 100 kg - Hammer on back 1 time and bright](https://freesound.org/s/386105/) | ldezem | count |
+| [Anvil - Lokomo 125 kg - Hammer on 16mm steel 1 time](https://freesound.org/s/386108/) | ldezem | count |
+| [Hose - Coupler remove](https://freesound.org/s/386182/) | ldezem | servo, ui_tick |
+| [Ratchet - Vlc - Tighten 1](https://freesound.org/s/386203/) | ldezem | ui_set, ui_tick |
+| [Steel - Angle iron drop small](https://freesound.org/s/386214/) | ldezem | hit_block, hit_head, hit_heavy, hit_ko, hit_light |
+| [Steel - Angle iron drop big](https://freesound.org/s/386215/) | ldezem | fall, hit_block, hit_heavy, hit_ko, hit_light |
+| [Steel - Combination drop short](https://freesound.org/s/386218/) | ldezem | fall, hit_block, hit_head, hit_heavy, hit_ko, hit_light |
+| [Power hammer - Billeter Klunz 50kg - Exhaust vent end short](https://freesound.org/s/386356/) | ldezem | steam |
+| [Power hammer - Billeter Klunz 50kg - Suction vent end](https://freesound.org/s/386360/) | ldezem | fall, getup, idle_engine_b, steam, step, swing_heavy, swing_light |
+| [Tool-case - Close](https://freesound.org/s/386402/) | ldezem | plate_tear |
+| [Tool-case - Close short](https://freesound.org/s/386403/) | ldezem | ui_set |
+| [Tool-case - Big Tool-case close](https://freesound.org/s/386404/) | ldezem | fall, getup, hit_block, step |
+| [bmb1.wav](https://freesound.org/s/388552/) | suzenako | fall, hit_heavy, hit_ko, step |
+| [bmb0.wav](https://freesound.org/s/388553/) | suzenako | hit_heavy, hit_ko |
+| [caja2.wav](https://freesound.org/s/388557/) | suzenako | fall |
+| [Metal_sink_drip_1.wav](https://freesound.org/s/389541/) | J0hnLang | oil_drip |
+| [Spray Can Rattle 170428_1483.wav](https://freesound.org/s/390334/) | megashroom | ui_paint |
+| [METAL SFX & FOLEY, Long light Screeching metal scrapes on stone.wav](https://freesound.org/s/392055/) | Alexbuk | plate_tear |
+| [Long, Medium Swish.mp3](https://freesound.org/s/395019/) | deleted_user_6479820 | swing_heavy |
+| [Welding_Electric Sparks.wav](https://freesound.org/s/396240/) | weaveofkev | spark |
+| [Crowd Cheer](https://freesound.org/s/397434/) | FoolBoyMedia | crowd_high, crowd_mid, crowd_roar |
+| [Whoosh](https://freesound.org/s/398608/) | Locky_bee | swing_heavy |
+| [Crowd Waiting Menin Gate 2016.wav](https://freesound.org/s/399070/) | Stitlown | crowd_low |
+| [Medium crowd cheering 01](https://freesound.org/s/400587/) | misjoc | crowd_roar |
+| [GateShutThumps.wav](https://freesound.org/s/401041/) | eardeer | fall, getup, hit_block, hit_head, hit_heavy, hit_ko, hit_light, step |
+| [GettingCloserThumps.wav](https://freesound.org/s/401198/) | eardeer | fall, getup, hit_block, hit_head, hit_heavy, hit_ko, hit_light, step |
+| [door metal big heavy close kinda slam thud echo offmic.wav](https://freesound.org/s/406197/) | kyles | fall, hit_heavy |
+| [PipeBurst.wav](https://freesound.org/s/411691/) | deoking | steam |
+| [Scored Basket at a Basketball Game](https://freesound.org/s/412162/) | phillyfan972 | crowd_roar |
+| [metal bang.mp3](https://freesound.org/s/414848/) | Link-Boy | hit_heavy, hit_ko |
+| [ship horn very close](https://freesound.org/s/420716/) | tierrafilm@gmail.com | horn |
+| [Footstep_Metal_1.wav](https://freesound.org/s/421134/) | GiocoSound | fall, getup, step |
+| [Jump_Metal_1.wav](https://freesound.org/s/421141/) | GiocoSound | getup, step |
+| [crowd.wav](https://freesound.org/s/421168/) | johnnyguitar01 | crowd_high, crowd_roar |
+| [Fenway Ambience 1.m4a](https://freesound.org/s/424295/) | Douglas711 | crowd_low, crowd_mid |
+| [Ironer Steam](https://freesound.org/s/425046/) | BEDEEN | steam |
+| [Whoosh #1](https://freesound.org/s/427823/) | Kinoton | swing_heavy |
+| [Crowd cheer.wav](https://freesound.org/s/430046/) | BeeProductive | crowd_roar |
+| [Big impact.wav](https://freesound.org/s/430977/) | AudioPapkin | hit_ko |
+| [Hammer hitting an anvil](https://freesound.org/s/434339/) | draftcraft | hit_head |

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>PIG IRON. Steel robots, one pit</title>
+<meta name="description" content="Build a two tonne robot and fight in the pit. Every dent stays.">
+<meta name="theme-color" content="#2a241d"><link rel="icon" href="./mark.svg" type="image/svg+xml">
+<meta property="og:title" content="PIG IRON"><meta property="og:description" content="Build a two tonne robot and fight in the pit. Every dent stays."><meta property="og:image" content="https://continad.github.io/pig-iron-site/share.jpg"><meta name="twitter:card" content="summary_large_image">
+  <script type="module" crossorigin src="./assets/index-CRP2RSY2.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BG9l7E50.css">
+</head>
+<body data-mode="load">
+<canvas id="c" aria-label="The pit: two robots facing each other"></canvas>
+<div class="shade" aria-hidden="true"></div>
+<header>
+  <a class="brand" href="./" aria-label="PIG IRON"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#mark"/></svg><span>PIG IRON</span></a>
+  <button id="snd" class="plain" aria-pressed="false">Sound off</button>
+</header>
+<div id="load" role="status"><b>Opening the hall</b><i><em></em></i></div>
+<section id="home">
+  <div class="say"><h1>Build it.<br>Break theirs.</h1><p>Two steel robots, one pit, 90 seconds. Every dent stays.</p></div>
+  <div class="go"><button id="fight" class="main">Fight<kbd>Enter</kbd></button><button id="bench" class="second">Change your robot</button></div>
+</section>
+<section id="hud" aria-hidden="true">
+  <div class="who a"><svg class="fig" viewBox="0 0 60 64"></svg><div><p class="nm"><b></b><span></span></p><div class="gau" data-k="head"><em>Head</em><div class="air"><i></i></div></div><div class="gau" data-k="chest"><em>Chest</em><div class="air"><i></i></div></div><div class="gau" data-k="air"><em>Air</em><div class="air"><i></i></div></div><div class="gau"><em>Balance</em><div class="lvl"><i></i></div></div></div></div>
+  <div class="clk"><b id="clk">90</b></div>
+  <div class="who b"><svg class="fig" viewBox="0 0 60 64"></svg><div><p class="nm"><b></b><span></span></p><div class="gau" data-k="head"><em>Head</em><div class="air"><i></i></div></div><div class="gau" data-k="chest"><em>Chest</em><div class="air"><i></i></div></div><div class="gau" data-k="air"><em>Air</em><div class="air"><i></i></div></div><div class="gau"><em>Balance</em><div class="lvl"><i></i></div></div></div></div>
+</section>
+<div id="call" aria-live="polite"></div>
+<div id="keys"><span><kbd>A</kbd><kbd>D</kbd> Step</span><span><kbd>J</kbd> Punch</span><span><kbd>K</kbd> Heavy, hold to load</span><span><kbd>L</kbd> Cover</span><span><kbd>Space</kbd> Slip</span><span><kbd>S</kbd> Aim low</span></div>
+<section id="end"><h2></h2><p></p><div><button id="again" class="main">Fight again<kbd>Enter</kbd></button><button id="tobench" class="second">Go to the bench</button></div></section>
+<section id="shop" aria-label="The bench"></section>
+<div id="pad" aria-hidden="true"><div class="stick"><i></i></div><div class="btns"><button data-b="64">Slip</button><button data-b="32">Cover</button><button data-b="8">Punch</button><button data-b="16" class="big">Heavy</button></div></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="mark" viewBox="0 0 64 64"><path fill-rule="evenodd" d="M7 6 21 11.5h22L57 6l3 17-6.5 9L50 54.5 43 59v-8H21v8l-7-4.5L10.500 32 4 23ZM15 22.500l11.500 5.800v-4.600L15 18ZM49 22.500l-11.500 5.800v-4.600L49 18ZM21 34h22l2 11.500H19Zm5.600 3a3.300 3.300 0 1 0 0 6.600 3.300 3.300 0 0 0 0-6.600Zm10.800 0a3.300 3.300 0 1 0 0 6.600 3.300 3.300 0 0 0 0-6.600Z"/></symbol></svg>
+</body></html>
